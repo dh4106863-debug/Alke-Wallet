@@ -1,0 +1,201 @@
+/*css index*/
+#main-title {
+    color: #198754; 
+}
+
+#btn-welcome {
+    background-color: #198754;
+    color: #f0eeee;            
+    border: 1px solid #09fc8a; 
+}
+
+#btn-welcome:hover {
+    background-color: #157347;
+    color: #ffffff;
+}
+
+.main-footer {
+    color: #000000; 
+    background-color: #ffffff;
+}
+/*css login*/
+/* Configuración estructural y dimensiones de la tarjeta de login */
+#login-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff; /* Color de fondo de la tarjeta */
+}
+
+/* Color personalizado para el título "Iniciar Sesión" */
+#login-title {
+    color: #198754; /* Cambia este valor por tu color corporativo principal */
+}
+
+/* Estilos y colores para el botón de ingreso */
+#btn-login {
+    background-color: #198754; /* Fondo del botón */
+    color: #ffffff;            /* Texto del botón */
+    border: 1px solid #198754;
+}
+
+#btn-login:hover {
+    background-color: #157347; /* Fondo al pasar el mouse */
+    color: #ffffff;
+}
+
+#loginError {
+    background-color: #f8d7da; /* Fondo rojo sutil de error */
+    color: #842029;            /* Texto rojo oscuro */
+    border: 1px solid #f5c2c7; /* Borde de la alerta */
+}
+
+/* css menu */
+#main-navbar {
+    background-color: #198754; /* Fondo verde para la barra */
+}
+
+#navbar-logo, 
+#main-navbar .nav-link {
+    color: #ffffff !important; /* Texto blanco para los enlaces */
+}
+
+#main-navbar .nav-link:hover,
+#main-navbar .nav-link.active {
+    color: #d1e7dd !important; /* Variación sutil de color al pasar el mouse u opción activa */
+}
+
+#nav-logout {
+    color: #ffc107 !important; /* Color destacado (amarillo/dorado) para el botón Salir */
+    font-weight: bold;
+}
+
+/*css deposito*/
+#deposit-container {
+    width: 100%;
+    max-width: 500px;
+}
+
+#deposit-title {
+    color: #198754;
+}
+
+#deposit-subtitle {
+    color: #6c757d;
+}
+
+#btn-submit-deposit {
+    background-color: #198754;
+    color: #ffffff;
+    border: 1px solid #198754;
+}
+
+#btn-submit-deposit:hover {
+    background-color: #157347;
+    color: #ffffff;
+}
+
+#link-return {
+    color: #0d6efd;
+}
+
+#link-return:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+}
+
+#modal-success-title {
+    color: #198754;
+}
+
+#btn-modal-close {
+    background-color: #6c757d;
+    color: #ffffff;
+    border: 1px solid #6c757d;
+}
+
+#btn-modal-close:hover {
+    background-color: #565e64;
+    color: #ffffff;
+}
+/*css sendmoney*/
+#sendmoney-container {
+    width: 100%;
+    max-width: 600px;
+}
+
+#send-title {
+    color: #198754;
+}
+
+#send-subtitle {
+    color: #6c757d;
+}
+
+#autocompleteList {
+    z-index: 1000;
+    top: 100%;
+}
+
+#btn-confirm-send {
+    background-color: #198754;
+    color: #ffffff;
+    border: 1px solid #198754;
+}
+
+#btn-confirm-send:hover {
+    background-color: #157347;
+    color: #ffffff;
+}
+
+#agenda-title {
+    color: #6c757d;
+}
+
+#btn-add-contact {
+    color: #6c757d;
+    background-color: transparent;
+    border: 1px solid #6c757d;
+    transition: all 0.2s ease-in-out;
+}
+
+#btn-add-contact:hover {
+    color: #ffffff;
+    background-color: #6c757d;
+}
+
+#link-return-menu {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+#link-return-menu:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+}
+/*css transactions*/
+#transactions-container {
+    width: 100%;
+    max-width: 700px;
+}
+
+#history-title {
+    color: #198754;
+}
+
+.tx-plus {
+    color: #198754;
+}
+
+.tx-minus {
+    color: #dc3545;
+}
+
+#link-back-menu {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+#link-back-menu:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+}
