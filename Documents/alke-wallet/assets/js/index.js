@@ -1,5 +1,5 @@
 $(document).ready(function () {
-    // ---- 1. INICIALIZACIÓN DE DATOS ----
+    
     if (!localStorage.getItem('balance')) {
         localStorage.setItem('balance', '150000');
     }
@@ -17,10 +17,10 @@ $(document).ready(function () {
     $('#currentBalanceDeposit').text(currentBalance.toLocaleString('es-CL'));
     $('#currentBalanceSend').text(currentBalance.toLocaleString('es-CL'));
 
-    // ---- 2. ANIMACIONES CON JQUERY ----
+    
     $('#mainDashboard').hide().fadeIn(800);
 
-    // ---- 3. VALIDACIÓN DE CREDENCIALES ----
+    
     $('#loginForm').on('submit', function (e) {
         e.preventDefault();
         let email = $('#email').val();
@@ -33,7 +33,7 @@ $(document).ready(function () {
         }
     });
 
-    // ---- 4. GESTIÓN DE DEPÓSITOS ----
+    
     $('#depositForm').on('submit', function (e) {
         e.preventDefault();
         let amount = parseFloat($('#depositAmount').val());
@@ -52,7 +52,7 @@ $(document).ready(function () {
         }
     });
 
-    // ---- 5. AUTOCOMPLETAR Y TRANSFERENCIAS ----
+    
     let contacts = JSON.parse(localStorage.getItem('contacts'));
 
     $('#searchContact').on('input', function () {
@@ -95,7 +95,7 @@ $(document).ready(function () {
         window.location.href = 'menu.html';
     });
 
-    // ---- 6. AGREGAR NUEVO CONTACTO ----
+    
     $('#addContactForm').on('submit', function (e) {
         e.preventDefault();
         let newContact = $('#newContactName').val().trim();
@@ -110,7 +110,7 @@ $(document).ready(function () {
         }
     });
 
-    // ---- 7. HISTORIAL DE TRANSACCIONES ----
+    
     if ($('#transactionTableBody').length > 0) {
         let history = JSON.parse(localStorage.getItem('history'));
         let $table = $('#transactionTableBody');
